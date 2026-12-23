@@ -19,7 +19,7 @@
 
 1. **Unzip** it into `World of Warcraft/_forever_/Interface/AddOns/`. You should end up with `AddOns/Hearth/Hearth.toc`.
 2. **Restart the game**, or type `/reload` if you are updating.
-3. **Type `/hearth`, then log in each alt once so Hearth can read it.**
+3. Type `/hearth`, then log in each alt once so Hearth can read it.
 
 Or hand it to your AI agent: *"Install the WoW addon github.com/olegperegudov/wow-hearth"*. Updating is the same request again. Every version is on the [releases page](https://github.com/olegperegudov/wow-hearth/releases).
 
