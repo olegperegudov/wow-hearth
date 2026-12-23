@@ -1,0 +1,6 @@
+<Bindings>
+    <!-- Esc > Options > Keybindings > AddOns > Hearth -->
+    <Binding name="HEARTH_TOGGLE" category="ADDONS">
+        Hearth_Toggle()
+    </Binding>
+</Bindings>
